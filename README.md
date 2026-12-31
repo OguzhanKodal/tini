@@ -35,6 +35,10 @@ bash kurulum/kur.sh
 
 Derler, simgeyi çizer, `/Applications/Tını.app` olarak kurar ve açar. macOS 26 (Tahoe) ve üstü, Xcode gerekmez (Komut Satırı Araçları yeter).
 
+## Lisans
+
+[MIT](LICENSE)
+
 ---
 
 Powered by [Nüve Dijital](https://nuvedigital.com)
